@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatima Salahuddin | Home</title>
+  <script>tailwind = { config: { corePlugins: { preflight: false } } }</script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="backdrop-blur shadow-lg">
+    <span class="logo">Fatima Salahuddin</span>
+    <button class="burger" aria-label="menu">&#9776;</button>
+    <ul class="links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="max-w-4xl mx-auto px-6 py-12">
+    <section class="hero">
+      <small>Hello, I am</small>
+      <h1>Fatima <span>Salahuddin</span></h1>
+      <div class="typed" id="typed"></div>
+      <div class="sid">Student ID: F20242661327</div>
+      <p style="max-width:600px;color:var(--muted);margin-bottom:26px">Computer Science student at UMT Lahore who builds Flask and SQL projects with clean code and practical problem solving.</p>
+      <div>
+        <a class="btn shadow-lg hover:scale-105 transition" href="projects.html">View Projects</a>
+        <a class="btn alt hover:scale-105 transition" href="contact.html">Contact Me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-xs tracking-wide">&copy; 2026 Fatima Salahuddin | Student ID: F20242661327 | UMT Lahore</footer>
+  <script src="script.js"></script>
+</body>
+</html>

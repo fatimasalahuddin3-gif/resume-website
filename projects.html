@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatima Salahuddin | Projects</title>
+  <script>tailwind = { config: { corePlugins: { preflight: false } } }</script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="backdrop-blur shadow-lg">
+    <span class="logo">Fatima Salahuddin</span>
+    <button class="burger" aria-label="menu">&#9776;</button>
+    <ul class="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="max-w-4xl mx-auto px-6 py-12">
+    <h1 class="page-title">Projects</h1>
+    <p class="lead">Personal projects and university course projects.</p>
+
+    <div class="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="personal">Personal</button>
+      <button data-f="university">University</button>
+    </div>
+
+    <div class="card reveal shadow-xl hover:-translate-y-1 transition duration-300" data-cat="personal">
+      <h3>Student Result &amp; Attendance Portal</h3>
+      <div class="meta">Personal | Python, Flask, SQLite</div>
+      <ul>
+        <li>Role-based login (admin and student) with session handling.</li>
+        <li>Marks and attendance management with search, filters and CSV export.</li>
+        <li>Relational schema with joins for result and attendance queries.</li>
+      </ul>
+      <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span>
+    </div>
+
+    <div class="card reveal shadow-xl hover:-translate-y-1 transition duration-300" data-cat="personal">
+      <h3>Expense Tracker Dashboard</h3>
+      <div class="meta">Personal | Flask REST API, JavaScript, Chart.js</div>
+      <ul>
+        <li>REST API with full CRUD for income and expenses.</li>
+        <li>Separate JavaScript frontend with category-wise and monthly charts.</li>
+      </ul>
+      <span class="tag">Flask</span><span class="tag">JavaScript</span><span class="tag">Chart.js</span><span class="tag">SQL</span>
+    </div>
+
+    <div class="card reveal shadow-xl hover:-translate-y-1 transition duration-300" data-cat="personal">
+      <h3>Web Scraper &amp; Data Cleaner</h3>
+      <div class="meta">Personal | Python, requests, pandas</div>
+      <ul>
+        <li>Collected data from a public website.</li>
+        <li>Cleaned it with pandas and exported to CSV/Excel.</li>
+      </ul>
+      <span class="tag">Python</span><span class="tag">pandas</span>
+    </div>
+
+    <div class="card reveal shadow-xl hover:-translate-y-1 transition duration-300" data-cat="university">
+      <h3>Bank Management System</h3>
+      <div class="meta">University | Programming Fundamentals</div>
+      <ul>
+        <li>Account creation, deposit, withdrawal and balance inquiry.</li>
+        <li>Menu-driven program using functions, loops, conditions and file handling.</li>
+      </ul>
+      <span class="tag">C++</span><span class="tag">File Handling</span>
+    </div>
+
+    <div class="card reveal shadow-xl hover:-translate-y-1 transition duration-300" data-cat="university">
+      <h3>Library Management System</h3>
+      <div class="meta">University | Object-Oriented Programming</div>
+      <ul>
+        <li>Books, members and librarian modelled as classes.</li>
+        <li>Uses encapsulation and inheritance for issue, return and search.</li>
+      </ul>
+      <span class="tag">OOP</span><span class="tag">Classes</span><span class="tag">Inheritance</span>
+    </div>
+
+    <div class="card reveal shadow-xl hover:-translate-y-1 transition duration-300" data-cat="university">
+      <h3>Music Playlist Manager</h3>
+      <div class="meta">University | Data Structures</div>
+      <ul>
+        <li>Playlist built with a linked list.</li>
+        <li>Add, remove, play next and previous songs.</li>
+      </ul>
+      <span class="tag">Linked List</span><span class="tag">Data Structures</span>
+    </div>
+
+    <div class="card reveal shadow-xl hover:-translate-y-1 transition duration-300" data-cat="university">
+      <h3>Software Engineering Documentation</h3>
+      <div class="meta">University | Software Engineering</div>
+      <ul>
+        <li>Project documentation prepared in LaTeX.</li>
+        <li>Covers requirements, design and software life cycle.</li>
+      </ul>
+      <span class="tag">LaTeX</span><span class="tag">SDLC</span>
+    </div>
+  </main>
+
+  <footer class="text-xs tracking-wide">&copy; 2026 Fatima Salahuddin | Student ID: F20242661327 | UMT Lahore</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatima Salahuddin | Contact</title>
+  <script>tailwind = { config: { corePlugins: { preflight: false } } }</script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="backdrop-blur shadow-lg">
+    <span class="logo">Fatima Salahuddin</span>
+    <button class="burger" aria-label="menu">&#9776;</button>
+    <ul class="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="max-w-4xl mx-auto px-6 py-12">
+    <h1 class="page-title">Contact</h1>
+    <p class="lead">Let's connect. Send me a message or find me online.</p>
+
+    <div class="grid gap-5">
+      <div class="card">
+        <h3>Details</h3>
+        <div class="meta">Get in touch</div>
+        <ul style="list-style:none;margin:0">
+          <li>Email: <a href="mailto:fatimasalahuddin3@gmail.com">fatimasalahuddin3@gmail.com</a></li>
+          <li>Phone: 0331-2512438</li>
+          <li>Location: Lahore, Pakistan</li>
+          <li>GitHub: <a href="https://github.com/fatimasalahuddin3-gif" target="_blank">fatimasalahuddin3-gif</a></li>
+          <li>LinkedIn: <a href="https://linkedin.com/in/fatima-salahuddin-8130aa372" target="_blank">fatima-salahuddin</a></li>
+        </ul>
+      </div>
+
+      <form class="card" id="cform">
+        <h3>Send a message</h3><br>
+        <input name="name" placeholder="Your name">
+        <input name="email" placeholder="Your email">
+        <textarea name="message" rows="4" placeholder="Message"></textarea>
+        <button class="btn shadow-lg hover:scale-105 transition" type="submit">Send</button>
+        <div id="msg"></div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="text-xs tracking-wide">&copy; 2026 Fatima Salahuddin | Student ID: F20242661327 | UMT Lahore</footer>
+  <script src="script.js"></script>
+</body>
+</html>
